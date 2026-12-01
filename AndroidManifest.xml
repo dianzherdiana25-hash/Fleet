@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sayang.fleet"
+    android:versionCode="4"
+    android:versionName="1.3">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <application android:label="Fleet" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="true" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="muse.ai" />
+                <data android:scheme="https" android:host="claude.ai" />
+                <data android:scheme="https" android:host="gemini.google.com" />
+                <data android:scheme="https" android:host="aistudio.google.com" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".R0" android:process=":r0" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R1" android:process=":r1" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R2" android:process=":r2" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R3" android:process=":r3" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R4" android:process=":r4" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R5" android:process=":r5" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R6" android:process=":r6" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R7" android:process=":r7" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R8" android:process=":r8" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R9" android:process=":r9" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R10" android:process=":r10" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R11" android:process=":r11" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R12" android:process=":r12" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R13" android:process=":r13" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R14" android:process=":r14" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R15" android:process=":r15" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R16" android:process=":r16" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R17" android:process=":r17" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R18" android:process=":r18" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R19" android:process=":r19" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R20" android:process=":r20" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R21" android:process=":r21" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R22" android:process=":r22" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R23" android:process=":r23" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R24" android:process=":r24" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R25" android:process=":r25" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R26" android:process=":r26" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R27" android:process=":r27" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R28" android:process=":r28" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R29" android:process=":r29" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R30" android:process=":r30" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R31" android:process=":r31" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R32" android:process=":r32" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R33" android:process=":r33" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R34" android:process=":r34" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R35" android:process=":r35" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R36" android:process=":r36" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R37" android:process=":r37" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R38" android:process=":r38" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R39" android:process=":r39" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R40" android:process=":r40" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R41" android:process=":r41" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R42" android:process=":r42" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R43" android:process=":r43" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R44" android:process=":r44" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R45" android:process=":r45" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R46" android:process=":r46" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R47" android:process=":r47" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R48" android:process=":r48" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R49" android:process=":r49" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R50" android:process=":r50" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R51" android:process=":r51" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R52" android:process=":r52" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R53" android:process=":r53" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R54" android:process=":r54" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R55" android:process=":r55" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R56" android:process=":r56" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R57" android:process=":r57" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R58" android:process=":r58" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R59" android:process=":r59" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R60" android:process=":r60" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R61" android:process=":r61" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R62" android:process=":r62" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R63" android:process=":r63" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R64" android:process=":r64" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R65" android:process=":r65" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R66" android:process=":r66" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R67" android:process=":r67" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R68" android:process=":r68" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R69" android:process=":r69" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R70" android:process=":r70" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R71" android:process=":r71" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R72" android:process=":r72" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R73" android:process=":r73" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R74" android:process=":r74" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R75" android:process=":r75" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R76" android:process=":r76" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R77" android:process=":r77" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R78" android:process=":r78" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R79" android:process=":r79" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R80" android:process=":r80" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R81" android:process=":r81" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R82" android:process=":r82" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R83" android:process=":r83" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R84" android:process=":r84" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R85" android:process=":r85" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R86" android:process=":r86" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R87" android:process=":r87" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R88" android:process=":r88" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R89" android:process=":r89" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R90" android:process=":r90" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R91" android:process=":r91" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R92" android:process=":r92" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R93" android:process=":r93" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R94" android:process=":r94" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R95" android:process=":r95" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R96" android:process=":r96" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R97" android:process=":r97" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R98" android:process=":r98" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R99" android:process=":r99" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R100" android:process=":r100" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R101" android:process=":r101" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R102" android:process=":r102" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R103" android:process=":r103" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R104" android:process=":r104" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R105" android:process=":r105" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R106" android:process=":r106" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R107" android:process=":r107" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R108" android:process=":r108" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R109" android:process=":r109" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R110" android:process=":r110" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R111" android:process=":r111" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R112" android:process=":r112" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R113" android:process=":r113" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R114" android:process=":r114" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R115" android:process=":r115" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R116" android:process=":r116" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R117" android:process=":r117" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R118" android:process=":r118" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R119" android:process=":r119" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R120" android:process=":r120" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R121" android:process=":r121" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R122" android:process=":r122" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R123" android:process=":r123" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R124" android:process=":r124" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R125" android:process=":r125" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R126" android:process=":r126" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R127" android:process=":r127" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R128" android:process=":r128" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R129" android:process=":r129" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R130" android:process=":r130" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R131" android:process=":r131" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R132" android:process=":r132" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R133" android:process=":r133" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R134" android:process=":r134" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R135" android:process=":r135" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R136" android:process=":r136" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R137" android:process=":r137" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R138" android:process=":r138" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R139" android:process=":r139" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R140" android:process=":r140" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R141" android:process=":r141" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R142" android:process=":r142" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R143" android:process=":r143" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R144" android:process=":r144" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R145" android:process=":r145" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R146" android:process=":r146" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R147" android:process=":r147" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R148" android:process=":r148" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R149" android:process=":r149" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R150" android:process=":r150" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R151" android:process=":r151" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R152" android:process=":r152" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R153" android:process=":r153" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R154" android:process=":r154" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R155" android:process=":r155" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R156" android:process=":r156" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R157" android:process=":r157" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R158" android:process=":r158" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R159" android:process=":r159" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R160" android:process=":r160" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R161" android:process=":r161" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R162" android:process=":r162" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R163" android:process=":r163" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R164" android:process=":r164" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R165" android:process=":r165" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R166" android:process=":r166" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R167" android:process=":r167" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R168" android:process=":r168" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R169" android:process=":r169" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R170" android:process=":r170" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R171" android:process=":r171" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R172" android:process=":r172" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R173" android:process=":r173" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R174" android:process=":r174" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R175" android:process=":r175" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R176" android:process=":r176" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R177" android:process=":r177" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R178" android:process=":r178" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R179" android:process=":r179" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R180" android:process=":r180" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R181" android:process=":r181" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R182" android:process=":r182" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R183" android:process=":r183" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R184" android:process=":r184" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R185" android:process=":r185" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R186" android:process=":r186" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R187" android:process=":r187" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R188" android:process=":r188" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R189" android:process=":r189" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R190" android:process=":r190" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R191" android:process=":r191" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R192" android:process=":r192" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R193" android:process=":r193" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R194" android:process=":r194" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R195" android:process=":r195" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R196" android:process=":r196" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R197" android:process=":r197" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R198" android:process=":r198" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".R199" android:process=":r199" android:launchMode="singleTask" android:excludeFromRecents="true" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <service android:name=".S0" android:process=":r0" android:exported="false" />
+        <service android:name=".S1" android:process=":r1" android:exported="false" />
+        <service android:name=".S2" android:process=":r2" android:exported="false" />
+        <service android:name=".S3" android:process=":r3" android:exported="false" />
+        <service android:name=".S4" android:process=":r4" android:exported="false" />
+        <service android:name=".S5" android:process=":r5" android:exported="false" />
+        <service android:name=".S6" android:process=":r6" android:exported="false" />
+        <service android:name=".S7" android:process=":r7" android:exported="false" />
+        <service android:name=".S8" android:process=":r8" android:exported="false" />
+        <service android:name=".S9" android:process=":r9" android:exported="false" />
+        <service android:name=".S10" android:process=":r10" android:exported="false" />
+        <service android:name=".S11" android:process=":r11" android:exported="false" />
+        <service android:name=".S12" android:process=":r12" android:exported="false" />
+        <service android:name=".S13" android:process=":r13" android:exported="false" />
+        <service android:name=".S14" android:process=":r14" android:exported="false" />
+        <service android:name=".S15" android:process=":r15" android:exported="false" />
+        <service android:name=".S16" android:process=":r16" android:exported="false" />
+        <service android:name=".S17" android:process=":r17" android:exported="false" />
+        <service android:name=".S18" android:process=":r18" android:exported="false" />
+        <service android:name=".S19" android:process=":r19" android:exported="false" />
+        <service android:name=".S20" android:process=":r20" android:exported="false" />
+        <service android:name=".S21" android:process=":r21" android:exported="false" />
+        <service android:name=".S22" android:process=":r22" android:exported="false" />
+        <service android:name=".S23" android:process=":r23" android:exported="false" />
+        <service android:name=".S24" android:process=":r24" android:exported="false" />
+        <service android:name=".S25" android:process=":r25" android:exported="false" />
+        <service android:name=".S26" android:process=":r26" android:exported="false" />
+        <service android:name=".S27" android:process=":r27" android:exported="false" />
+        <service android:name=".S28" android:process=":r28" android:exported="false" />
+        <service android:name=".S29" android:process=":r29" android:exported="false" />
+        <service android:name=".S30" android:process=":r30" android:exported="false" />
+        <service android:name=".S31" android:process=":r31" android:exported="false" />
+        <service android:name=".S32" android:process=":r32" android:exported="false" />
+        <service android:name=".S33" android:process=":r33" android:exported="false" />
+        <service android:name=".S34" android:process=":r34" android:exported="false" />
+        <service android:name=".S35" android:process=":r35" android:exported="false" />
+        <service android:name=".S36" android:process=":r36" android:exported="false" />
+        <service android:name=".S37" android:process=":r37" android:exported="false" />
+        <service android:name=".S38" android:process=":r38" android:exported="false" />
+        <service android:name=".S39" android:process=":r39" android:exported="false" />
+        <service android:name=".S40" android:process=":r40" android:exported="false" />
+        <service android:name=".S41" android:process=":r41" android:exported="false" />
+        <service android:name=".S42" android:process=":r42" android:exported="false" />
+        <service android:name=".S43" android:process=":r43" android:exported="false" />
+        <service android:name=".S44" android:process=":r44" android:exported="false" />
+        <service android:name=".S45" android:process=":r45" android:exported="false" />
+        <service android:name=".S46" android:process=":r46" android:exported="false" />
+        <service android:name=".S47" android:process=":r47" android:exported="false" />
+        <service android:name=".S48" android:process=":r48" android:exported="false" />
+        <service android:name=".S49" android:process=":r49" android:exported="false" />
+        <service android:name=".S50" android:process=":r50" android:exported="false" />
+        <service android:name=".S51" android:process=":r51" android:exported="false" />
+        <service android:name=".S52" android:process=":r52" android:exported="false" />
+        <service android:name=".S53" android:process=":r53" android:exported="false" />
+        <service android:name=".S54" android:process=":r54" android:exported="false" />
+        <service android:name=".S55" android:process=":r55" android:exported="false" />
+        <service android:name=".S56" android:process=":r56" android:exported="false" />
+        <service android:name=".S57" android:process=":r57" android:exported="false" />
+        <service android:name=".S58" android:process=":r58" android:exported="false" />
+        <service android:name=".S59" android:process=":r59" android:exported="false" />
+        <service android:name=".S60" android:process=":r60" android:exported="false" />
+        <service android:name=".S61" android:process=":r61" android:exported="false" />
+        <service android:name=".S62" android:process=":r62" android:exported="false" />
+        <service android:name=".S63" android:process=":r63" android:exported="false" />
+        <service android:name=".S64" android:process=":r64" android:exported="false" />
+        <service android:name=".S65" android:process=":r65" android:exported="false" />
+        <service android:name=".S66" android:process=":r66" android:exported="false" />
+        <service android:name=".S67" android:process=":r67" android:exported="false" />
+        <service android:name=".S68" android:process=":r68" android:exported="false" />
+        <service android:name=".S69" android:process=":r69" android:exported="false" />
+        <service android:name=".S70" android:process=":r70" android:exported="false" />
+        <service android:name=".S71" android:process=":r71" android:exported="false" />
+        <service android:name=".S72" android:process=":r72" android:exported="false" />
+        <service android:name=".S73" android:process=":r73" android:exported="false" />
+        <service android:name=".S74" android:process=":r74" android:exported="false" />
+        <service android:name=".S75" android:process=":r75" android:exported="false" />
+        <service android:name=".S76" android:process=":r76" android:exported="false" />
+        <service android:name=".S77" android:process=":r77" android:exported="false" />
+        <service android:name=".S78" android:process=":r78" android:exported="false" />
+        <service android:name=".S79" android:process=":r79" android:exported="false" />
+        <service android:name=".S80" android:process=":r80" android:exported="false" />
+        <service android:name=".S81" android:process=":r81" android:exported="false" />
+        <service android:name=".S82" android:process=":r82" android:exported="false" />
+        <service android:name=".S83" android:process=":r83" android:exported="false" />
+        <service android:name=".S84" android:process=":r84" android:exported="false" />
+        <service android:name=".S85" android:process=":r85" android:exported="false" />
+        <service android:name=".S86" android:process=":r86" android:exported="false" />
+        <service android:name=".S87" android:process=":r87" android:exported="false" />
+        <service android:name=".S88" android:process=":r88" android:exported="false" />
+        <service android:name=".S89" android:process=":r89" android:exported="false" />
+        <service android:name=".S90" android:process=":r90" android:exported="false" />
+        <service android:name=".S91" android:process=":r91" android:exported="false" />
+        <service android:name=".S92" android:process=":r92" android:exported="false" />
+        <service android:name=".S93" android:process=":r93" android:exported="false" />
+        <service android:name=".S94" android:process=":r94" android:exported="false" />
+        <service android:name=".S95" android:process=":r95" android:exported="false" />
+        <service android:name=".S96" android:process=":r96" android:exported="false" />
+        <service android:name=".S97" android:process=":r97" android:exported="false" />
+        <service android:name=".S98" android:process=":r98" android:exported="false" />
+        <service android:name=".S99" android:process=":r99" android:exported="false" />
+        <service android:name=".S100" android:process=":r100" android:exported="false" />
+        <service android:name=".S101" android:process=":r101" android:exported="false" />
+        <service android:name=".S102" android:process=":r102" android:exported="false" />
+        <service android:name=".S103" android:process=":r103" android:exported="false" />
+        <service android:name=".S104" android:process=":r104" android:exported="false" />
+        <service android:name=".S105" android:process=":r105" android:exported="false" />
+        <service android:name=".S106" android:process=":r106" android:exported="false" />
+        <service android:name=".S107" android:process=":r107" android:exported="false" />
+        <service android:name=".S108" android:process=":r108" android:exported="false" />
+        <service android:name=".S109" android:process=":r109" android:exported="false" />
+        <service android:name=".S110" android:process=":r110" android:exported="false" />
+        <service android:name=".S111" android:process=":r111" android:exported="false" />
+        <service android:name=".S112" android:process=":r112" android:exported="false" />
+        <service android:name=".S113" android:process=":r113" android:exported="false" />
+        <service android:name=".S114" android:process=":r114" android:exported="false" />
+        <service android:name=".S115" android:process=":r115" android:exported="false" />
+        <service android:name=".S116" android:process=":r116" android:exported="false" />
+        <service android:name=".S117" android:process=":r117" android:exported="false" />
+        <service android:name=".S118" android:process=":r118" android:exported="false" />
+        <service android:name=".S119" android:process=":r119" android:exported="false" />
+        <service android:name=".S120" android:process=":r120" android:exported="false" />
+        <service android:name=".S121" android:process=":r121" android:exported="false" />
+        <service android:name=".S122" android:process=":r122" android:exported="false" />
+        <service android:name=".S123" android:process=":r123" android:exported="false" />
+        <service android:name=".S124" android:process=":r124" android:exported="false" />
+        <service android:name=".S125" android:process=":r125" android:exported="false" />
+        <service android:name=".S126" android:process=":r126" android:exported="false" />
+        <service android:name=".S127" android:process=":r127" android:exported="false" />
+        <service android:name=".S128" android:process=":r128" android:exported="false" />
+        <service android:name=".S129" android:process=":r129" android:exported="false" />
+        <service android:name=".S130" android:process=":r130" android:exported="false" />
+        <service android:name=".S131" android:process=":r131" android:exported="false" />
+        <service android:name=".S132" android:process=":r132" android:exported="false" />
+        <service android:name=".S133" android:process=":r133" android:exported="false" />
+        <service android:name=".S134" android:process=":r134" android:exported="false" />
+        <service android:name=".S135" android:process=":r135" android:exported="false" />
+        <service android:name=".S136" android:process=":r136" android:exported="false" />
+        <service android:name=".S137" android:process=":r137" android:exported="false" />
+        <service android:name=".S138" android:process=":r138" android:exported="false" />
+        <service android:name=".S139" android:process=":r139" android:exported="false" />
+        <service android:name=".S140" android:process=":r140" android:exported="false" />
+        <service android:name=".S141" android:process=":r141" android:exported="false" />
+        <service android:name=".S142" android:process=":r142" android:exported="false" />
+        <service android:name=".S143" android:process=":r143" android:exported="false" />
+        <service android:name=".S144" android:process=":r144" android:exported="false" />
+        <service android:name=".S145" android:process=":r145" android:exported="false" />
+        <service android:name=".S146" android:process=":r146" android:exported="false" />
+        <service android:name=".S147" android:process=":r147" android:exported="false" />
+        <service android:name=".S148" android:process=":r148" android:exported="false" />
+        <service android:name=".S149" android:process=":r149" android:exported="false" />
+        <service android:name=".S150" android:process=":r150" android:exported="false" />
+        <service android:name=".S151" android:process=":r151" android:exported="false" />
+        <service android:name=".S152" android:process=":r152" android:exported="false" />
+        <service android:name=".S153" android:process=":r153" android:exported="false" />
+        <service android:name=".S154" android:process=":r154" android:exported="false" />
+        <service android:name=".S155" android:process=":r155" android:exported="false" />
+        <service android:name=".S156" android:process=":r156" android:exported="false" />
+        <service android:name=".S157" android:process=":r157" android:exported="false" />
+        <service android:name=".S158" android:process=":r158" android:exported="false" />
+        <service android:name=".S159" android:process=":r159" android:exported="false" />
+        <service android:name=".S160" android:process=":r160" android:exported="false" />
+        <service android:name=".S161" android:process=":r161" android:exported="false" />
+        <service android:name=".S162" android:process=":r162" android:exported="false" />
+        <service android:name=".S163" android:process=":r163" android:exported="false" />
+        <service android:name=".S164" android:process=":r164" android:exported="false" />
+        <service android:name=".S165" android:process=":r165" android:exported="false" />
+        <service android:name=".S166" android:process=":r166" android:exported="false" />
+        <service android:name=".S167" android:process=":r167" android:exported="false" />
+        <service android:name=".S168" android:process=":r168" android:exported="false" />
+        <service android:name=".S169" android:process=":r169" android:exported="false" />
+        <service android:name=".S170" android:process=":r170" android:exported="false" />
+        <service android:name=".S171" android:process=":r171" android:exported="false" />
+        <service android:name=".S172" android:process=":r172" android:exported="false" />
+        <service android:name=".S173" android:process=":r173" android:exported="false" />
+        <service android:name=".S174" android:process=":r174" android:exported="false" />
+        <service android:name=".S175" android:process=":r175" android:exported="false" />
+        <service android:name=".S176" android:process=":r176" android:exported="false" />
+        <service android:name=".S177" android:process=":r177" android:exported="false" />
+        <service android:name=".S178" android:process=":r178" android:exported="false" />
+        <service android:name=".S179" android:process=":r179" android:exported="false" />
+        <service android:name=".S180" android:process=":r180" android:exported="false" />
+        <service android:name=".S181" android:process=":r181" android:exported="false" />
+        <service android:name=".S182" android:process=":r182" android:exported="false" />
+        <service android:name=".S183" android:process=":r183" android:exported="false" />
+        <service android:name=".S184" android:process=":r184" android:exported="false" />
+        <service android:name=".S185" android:process=":r185" android:exported="false" />
+        <service android:name=".S186" android:process=":r186" android:exported="false" />
+        <service android:name=".S187" android:process=":r187" android:exported="false" />
+        <service android:name=".S188" android:process=":r188" android:exported="false" />
+        <service android:name=".S189" android:process=":r189" android:exported="false" />
+        <service android:name=".S190" android:process=":r190" android:exported="false" />
+        <service android:name=".S191" android:process=":r191" android:exported="false" />
+        <service android:name=".S192" android:process=":r192" android:exported="false" />
+        <service android:name=".S193" android:process=":r193" android:exported="false" />
+        <service android:name=".S194" android:process=":r194" android:exported="false" />
+        <service android:name=".S195" android:process=":r195" android:exported="false" />
+        <service android:name=".S196" android:process=":r196" android:exported="false" />
+        <service android:name=".S197" android:process=":r197" android:exported="false" />
+        <service android:name=".S198" android:process=":r198" android:exported="false" />
+        <service android:name=".S199" android:process=":r199" android:exported="false" />
+    </application>
+</manifest>

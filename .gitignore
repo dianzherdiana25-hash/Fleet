@@ -1,0 +1,11 @@
+build/
+*.apk
+*.keystore
+*.keystore
+assets/fonts/*.ttf
+assets/logos/*.png
+design/*.png
+design/logos/*.png
+design/logos/si.json
+.asset-tools/
+*.idsig

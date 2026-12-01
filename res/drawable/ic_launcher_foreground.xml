@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- F constellation, locked design: periwinkle lines, white nodes, amber hero node -->
+    <path android:pathData="M32.9,83.5 L32.9,24.5" android:strokeColor="#A89EF0" android:strokeWidth="3.2" android:strokeLineCap="round"/>
+    <path android:pathData="M32.9,24.5 L75.1,24.5" android:strokeColor="#A89EF0" android:strokeWidth="3.2" android:strokeLineCap="round"/>
+    <path android:pathData="M32.9,54 L63.3,54" android:strokeColor="#A89EF0" android:strokeWidth="3.2" android:strokeLineCap="round"/>
+    <path android:pathData="M26,83.5 a6.9,6.9 0 1,0 13.8,0 a6.9,6.9 0 1,0 -13.8,0" android:fillColor="#FFFFFF" android:fillAlpha="0.25"/>
+    <path android:pathData="M26,24.5 a6.9,6.9 0 1,0 13.8,0 a6.9,6.9 0 1,0 -13.8,0" android:fillColor="#FFFFFF" android:fillAlpha="0.25"/>
+    <path android:pathData="M26,54 a6.9,6.9 0 1,0 13.8,0 a6.9,6.9 0 1,0 -13.8,0" android:fillColor="#FFFFFF" android:fillAlpha="0.25"/>
+    <path android:pathData="M56.4,54 a6.9,6.9 0 1,0 13.8,0 a6.9,6.9 0 1,0 -13.8,0" android:fillColor="#FFFFFF" android:fillAlpha="0.25"/>
+    <path android:pathData="M65.6,24.5 a9.5,9.5 0 1,0 19,0 a9.5,9.5 0 1,0 -19,0" android:fillColor="#FFB020" android:fillAlpha="0.3"/>
+    <path android:pathData="M27.6,83.5 a5.3,5.3 0 1,0 10.6,0 a5.3,5.3 0 1,0 -10.6,0" android:fillColor="#FFFFFF"/>
+    <path android:pathData="M27.6,24.5 a5.3,5.3 0 1,0 10.6,0 a5.3,5.3 0 1,0 -10.6,0" android:fillColor="#FFFFFF"/>
+    <path android:pathData="M27.6,54 a5.3,5.3 0 1,0 10.6,0 a5.3,5.3 0 1,0 -10.6,0" android:fillColor="#FFFFFF"/>
+    <path android:pathData="M58,54 a5.3,5.3 0 1,0 10.6,0 a5.3,5.3 0 1,0 -10.6,0" android:fillColor="#FFFFFF"/>
+    <path android:pathData="M67.1,24.5 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" android:fillColor="#FFB020"/>
+</vector>
